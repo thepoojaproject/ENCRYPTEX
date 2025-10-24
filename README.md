@@ -250,7 +250,7 @@
         <footer>
             <div>CONFIDENTIAL - UNAUTHORIZED ACCESS PROHIBITED</div>
             <div>VERSION 7.3.2 - ENCRYPTION LEVEL: MAXIMUM</div>
-            <div>Made in ❤ By Armeen</div>
+            <div>Made in ❤️ By Armeen</div>
         </footer>
     </div>
 
